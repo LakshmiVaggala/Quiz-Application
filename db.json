@@ -1,0 +1,100 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlinks and Text Markup Language",
+        "Hyperlinking Text Management Language"
+      ],
+      "correct": "Hyper Text Markup Language",
+      "subject": "HTML"
+    },
+    {
+      "id": 2,
+      "question": "Which property is used to change the background color in CSS?",
+      "options": [
+        "color",
+        "background-color",
+        "bgcolor",
+        "background"
+      ],
+      "correct": "background-color",
+      "subject": "CSS"
+    },
+    {
+      "id": 3,
+      "question": "Which company developed JavaScript?",
+      "options": [
+        "Microsoft",
+        "Sun Microsystems",
+        "Netscape",
+        "Oracle"
+      ],
+      "correct": "Netscape",
+      "subject": "JavaScript"
+    },
+    {
+      "id": 4,
+      "question": "What hook is used to manage state in React?",
+      "options": [
+        "useEffect",
+        "useState",
+        "useContext",
+        "useReducer"
+      ],
+      "correct": "useState",
+      "subject": "React"
+    },
+    {
+      "id": 5,
+      "question": "Which tag is used to create a hyperlink in HTML?",
+      "options": [
+        "<link>",
+        "<a>",
+        "<href>",
+        "<hyper>"
+      ],
+      "correct": "<a>",
+      "subject": "HTML"
+    },
+    {
+      "id": 6,
+      "question": "Which CSS property controls the text size?",
+      "options": [
+        "font-style",
+        "text-size",
+        "font-size",
+        "text-style"
+      ],
+      "correct": "font-size",
+      "subject": "CSS"
+    },
+    {
+      "id": 7,
+      "question": "How do you write a comment in JavaScript?",
+      "options": [
+        "// This is a comment",
+        "/* This is a comment */",
+        "# This is a comment",
+        "<!-- This is a comment -->"
+      ],
+      "correct": "// This is a comment",
+      "subject": "JavaScript"
+    },
+    {
+      "id": 8,
+      "question": "Which lifecycle hook runs after the component mounts in React?",
+      "options": [
+        "componentDidMount",
+        "useEffect",
+        "useLayoutEffect",
+        "useMemo"
+      ],
+      "correct": "useEffect",
+      "subject": "React"
+    }
+  ]
+}
